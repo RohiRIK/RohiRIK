@@ -2,34 +2,24 @@
 
 # Rohi Rikman
 
-I build tools for AI coding agents and ship them across many agent hosts at once. The M365 security work is the domain I apply inside that frame.
+I maintain open-source tools for AI coding agents and security workflows. Start with OpenLTM if you want your agent to remember decisions across sessions, or Aegis if you want one report from several security scanners.
 
-→ [CloudJourneyBlog](https://rohi-lab.org) · [LinkedIn](https://www.linkedin.com/in/rohi-rikman-48831b239) · [X](https://x.com/RRyqmn)
+## Start here
 
-## Agent tooling
+**[OpenLTM](https://github.com/RohiRIK/OpenLtm)** — Local-first memory for Claude Code, OpenCode, Pi, OpenClaw, and Hermes. Save a decision in one session and recall it in the next; the data stays in SQLite on your machine.
 
-**[OpenLtm](https://github.com/RohiRIK/OpenLtm)** — long-term memory for Claude Code. Semantic search over what I've already worked out, context injected back into the session, learning so the next session starts further along. The only repo I work on daily. TypeScript, MIT.
+[Quickstart](https://github.com/RohiRIK/OpenLtm#quick-start) · [Release notes](https://github.com/RohiRIK/OpenLtm/releases) · [Ask a question or report a problem](https://github.com/RohiRIK/OpenLtm/discussions) · [Contribute](https://github.com/RohiRIK/OpenLtm/blob/main/CONTRIBUTING.md)
 
-**microsoft-graph-security** *(private)* — M365 security investigation skills, packaged once for many agents, with 47 documented hosts. Read-only by default; writes need explicit opt-in.
+**[Aegis Security Agent](https://github.com/RohiRIK/aegis-security-agent)** — Run several security scanners and get one report. Aegis reports what it finds; you decide what to fix or enforce.
 
-**Omarchy bar widgets** — a QML desktop stack for observing what agents actually do:
-[agent-monitor](https://github.com/RohiRIK/omarchy-agent-monitor) ·
-[docker-monitor](https://github.com/RohiRIK/omarchy-docker-monitor) ·
-[rohi.network](https://github.com/RohiRIK/rohi.network) ·
-[plugin-lab](https://github.com/RohiRIK/omarchy-plugin-lab)
+[Quickstart](https://github.com/RohiRIK/aegis-security-agent#quick-start) · [Release notes](https://github.com/RohiRIK/aegis-security-agent/releases)
 
-**[skills](https://github.com/RohiRIK/skills)** — my everyday agent skills library, for Claude Code, opencode and friends.
+## Selected work
 
-## Security
+- **[Omarchy Plugin Lab](https://github.com/RohiRIK/omarchy-plugin-lab)** tracks the health, feedback, and marketplace status of plugins you maintain. Other projects: [Agent Skills](https://github.com/RohiRIK/skills) and [rohi.network](https://github.com/RohiRIK/rohi.network).
+- **[Argus](https://github.com/griffin31-public/argus)** is self-hosted Microsoft 365 reporting and automation, now hosted under `griffin31-public` and licensed under MIT.
+- **Upstream:** I [added OpenLTM to the Hermes community plugin catalog](https://github.com/NousResearch/hermes-agent/pull/124932) so Hermes users can find it there.
 
-**[argus](https://github.com/RohiRIK/argus)** — self-hosted, Dockerized notification and reporting for M365, for IT admins and security teams. My most-starred repo and the one I have not touched since June; MIT is on the way in [argus#7](https://github.com/RohiRIK/argus/pull/7).
-
-Also: [fleetwatch](https://github.com/RohiRIK/fleetwatch) (Intune inventory) · [synapse-mcp](https://github.com/RohiRIK/synapse-mcp) (tenant-isolated MCP gateway) · [aegis-security-agent](https://github.com/RohiRIK/aegis-security-agent) · [corporate-on-demand](https://github.com/RohiRIK/corporate-on-demand)
-
-## Elsewhere
-
-Contributing outside my own repos: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), [omacom/omarchy](https://github.com/omacom/omarchy) and the [plugin marketplace](https://github.com/omacom/omarchy-plugin-marketplace). Most of what I file against my own estate is security findings, not features.
-
-**Stack** — TypeScript · Python · Next.js · PostgreSQL · Docker · M365 · Azure · GCP · Claude Code · MCP · QML · PowerShell
+[CloudJourneyBlog](https://rohi-lab.org) · [LinkedIn](https://www.linkedin.com/in/rohi-rikman-48831b239) · [X](https://x.com/RRyqmn)
 
 <p align="center"><sub>Powered by caffeine and questionable life choices.</sub></p>
